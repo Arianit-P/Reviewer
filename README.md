@@ -77,9 +77,6 @@ No server or build step is needed.
 - All form fields, including the cover image, are required.
 - The layout is designed for desktop screens, with no dedicated mobile layout.
 
-## Documentation
-
-For the development process, prototype sketches, function tree and pseudocode of the main functions, see [`beskrivning.pdf`](beskrivning.pdf).
 
 ## Contributing
 
