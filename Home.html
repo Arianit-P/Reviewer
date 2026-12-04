@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <title>Home</title>
+    <meta charset="UTF-8">
+    <meta name="author" content="Arianit Paso">
+    <meta name="description"
+        content="My introductory exercise regarding web-designing through HTML5, CSS3, Javascript and JQuery. This is the index-page of my webside">
+    <meta name="generator" content="Visual Studio Code">
+    <meta name="keywords" content="HTML5, CSS3, JavaScript, JQuery, introductory exercise, webdesign">
+    <link href="Css.css" type="text/css" rel="stylesheet">
+</head>
+
+<body>
+
+
+
+    <nav>
+        <header id="header">
+            <h1>Reviewer</h1>
+        </header>
+        <a href="#Home.html">Home</a>
+        <div class="dropDownMenuCategory">
+            <p>Movies</p>
+            <div class="Listing" id="movieList">
+            </div>
+        </div>
+        <div class="dropDownMenuCategory">
+            <p>Books</p>
+            <div class="Listing" id="bookList">
+            </div>
+        </div>
+        <div class="dropDownMenuCategory">
+            <p>Tv-Series</p>
+            <div class="Listing" id="seriesList">
+            </div>
+        </div>
+        <button id="openForm">Add Entry</button>
+    </nav>
+
+    <section id="slideShowObject" class="view">
+        <article id="slideContainer">
+        </article>
+    </section>
+
+
+    <section id="previewView" class="view hide">
+        <article>
+            <img id="previewPicture" src="photo.jpg" alt="Photo of the users">
+        </article>
+        <article id="information">
+
+            <h2 id="previewTitle">Title</h2>
+            
+            <p>Franchise:</p>
+            <p id="previewFranchise" class="previewInformation"></p>
+
+            <p>Viewed:</p>
+            <p id="previewDate" class="previewInformation"></p>
+
+            <p>Description: </p>
+            <p id="previewDescription" class="previewInformation"></p>
+
+            <p>Status</p>
+            <p id="previewStatus" class="previewInformation"></p>
+
+            <p>Rating: </p>
+            <p id="previewRating" class="previewInformation"></p>
+
+            <p>Type: </p>
+            <p id="previewType" class="previewInformation"></p>
+
+
+        </article>
+
+        <article id="franchisePreviews">
+        </article>
+    </section>
+
+    <section id="mediaList">
+        <ul id="movieColumn"></ul>
+        <ul id="seriesColumn"></ul>
+        <ul id="bookColumn"></ul>
+
+    </section>
+
+
+    <section id="formView" class="view hide">
+        <form id="media">
+            <label for="type">
+                Type of Media:
+                <select id="type">
+                    <option value="Movie">Movie</option>
+                    <option value="TV-Series">TV-Series</option>
+                    <option value="Book">Book</option>
+                </select>
+            </label>
+            <label for="title">
+                Title:
+                <input type="text" id="title">
+            </label>
+            <label for="franchise">Franchise:
+                <input type="text" id="franchise">
+            </label>
+            <label>
+                Franchises in the Database:
+                <select id="franchiseList">
+                </select>
+            </label>
+            <label for="dateViewed">Date Viewed:
+                <input type="date" id="dateViewed" required>
+            </label>
+            <label for="description">Description:
+                <textarea id="description"></textarea>
+            </label>
+            <label for="status">Status:
+                <select id="status">
+                    <option value="planned">Planned</option>
+                    <option value="watching/reading">Watching/Reading</option>
+                    <option value="completed">Completed</option>
+                </select>
+            </label>
+            <label for="rating">Rating:
+                <select id="rating">
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5</option>
+                    <option value="6">6</option>
+                    <option value="7">7</option>
+                    <option value="8">8</option>
+                    <option value="9">9</option>
+                    <option value="10">10</option>
+                </select>
+            </label>
+            <p>Image:</p>
+                <figure id="dragArea">
+                    <img id="mediaPhoto" src="photo.jpg" alt="Photo of the users" class="hide">
+                </figure>
+            <button id="submit">Submit</button>
+        </form>
+    </section>
+
+    <script src="jquery-3.7.1.js"></script>
+    <script src="Javascript.js"></script>
+
+
+</body>
+
+</html>

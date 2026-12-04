@@ -1,0 +1,316 @@
+body{
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 15px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas:"nav nav nav" "slideShowObject slideShowObject slideShowObject" "movieHeader seriesHeader bookHeader"  "mediaList mediaList mediaList" "previewView previewView formView";
+}
+
+nav {
+    background-color: aliceblue;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    height:auto;
+    width:100%;
+    grid-area: nav;
+}
+#header{
+    left: 1%;
+    position: absolute;
+}
+nav p{
+   cursor:pointer; 
+}
+nav > a{
+    padding: 0 2%; 
+    display: inline-flex;
+    align-items: center;
+    height: 100%;
+    border: 1px solid rgba(0,0,0,0);
+}
+.Listing{
+    display:flex;  
+    flex-direction: column;
+    position: absolute;
+    top:100%;
+    left:0;
+    opacity: 0;
+    transition: opacity 0.5s ease-out;
+    pointer-events: none;
+    max-height: 300px;
+    overflow-y:auto;
+    z-index: 999;
+    width: 150px; 
+    border-radius: 5px;
+    scrollbar-width: none;
+}
+.Listing a{
+    scrollbar-width: none;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    z-index: 999;
+    box-sizing: border-box;
+    display:block;
+    padding: 10px;
+    
+}
+.dropDownMenuCategory:hover{
+    background-color: rgb(202, 230, 255);
+    border: 1px rgba(0, 0, 0, 0.677) solid;
+    cursor: pointer;
+}
+nav > a:hover{
+    background-color: rgb(202, 230, 255);
+    border: 1px rgba(0, 0, 0, 0.677) solid;
+    cursor: pointer;
+}
+.Listing > a:hover{
+    background-color: rgb(202, 230, 255);
+    border: 1px rgba(0, 0, 0, 0.677) solid;
+}
+a:link{
+    color: black;
+    text-decoration: none;
+}
+a:visited{
+    color:black;
+}
+.dropDownMenuCategory{
+    border: 1px solid rgba(0,0,0,0);
+    outline: none;
+    background-color:aliceblue;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: inherit;
+    padding: 0 2% 0 2%;
+    position: relative;
+    height: auto;
+}
+
+
+
+
+.show{
+    opacity: 1;
+    background-color: rgb(215, 252, 255);
+    pointer-events: auto;
+}
+.hide{
+    display:none !important;
+}
+
+
+
+
+
+#media{
+    background-color:rgba(239, 225, 255, 0.862);
+    width:70%;
+    border-radius: 10px;
+    gap: 10px;
+    margin-top: 10px;
+    justify-self: center;
+    padding-bottom: 10px;
+    border: 1px plum solid;
+}
+#media > label{
+    display:flex;
+    flex-direction: column;
+    padding:5px;
+    margin-top: 5px;
+    
+}
+#description{
+    width: 100%;
+    box-sizing: border-box;
+    height: 100px;
+    resize: none;
+    display:block;
+}
+#dragArea{
+    background-color: rgba(255, 0, 0, 0.326);
+    width: 80%;
+    height: 250px;
+    box-sizing: border-box;
+    align-self: center;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+#mediaPhoto{
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: contain;
+
+}
+#submit{
+    border-radius: 10px;
+    width: 30%;
+    justify-self: center;
+    display:flex;
+    justify-content: center;
+}
+
+
+
+
+
+
+#previewPicture{
+    width: 350px;
+    height: 525px;
+    justify-content: center;
+    align-items: center;
+    padding: 10px 20px 10px 10px;
+}
+#previewView{
+    background-color: aliceblue;
+    width: 90%;
+    margin: 20px;
+    border: 20px; 
+    padding: 10px;
+    grid-area: previewView;
+    display:grid;
+    grid-template-columns: auto 1fr;
+}
+#previewDescription {
+    box-sizing: border-box;
+}
+.franchiseImage {
+    width: 100px;
+    height:150px;
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 5px;
+    margin: 2px 2px;
+
+}
+#franchisePreviews{
+    display: flex;
+    background-color: snow;
+    width: fit-content;
+    height: fit-content;
+    border-radius: 10px;
+    padding: 10px;
+}
+#information{
+    display: flex;
+    flex-direction: column;
+}
+#information > .previewInformation{
+    border-top: 1px solid black;
+    background-color:beige;
+    border-radius: 2px;
+    padding:5px;
+    margin: 0;
+    box-sizing: border-box;
+}
+.previewInformation >p{
+    width:fit-content;
+}
+
+
+
+
+
+
+
+#slideShowObject{
+    width:95%;
+    border: 2px solid rgb(23, 23, 23);
+    display: grid;
+    overflow-x: hidden;
+    scrollbar-width: none;
+    justify-self: center;
+    position: relative;
+    margin: 20px;
+    grid-area: slideShowObject;
+}
+#slideContainer{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    animation: infinite linear slidemove;
+    margin: 15px 15px;
+}
+@keyframes slidemove {
+    from{translate: 0;}
+    to{translate:-50%;}
+}
+.imageSlide{
+    width: 350px;
+    height: 525px;
+}
+
+
+
+
+
+
+#openForm{
+    padding: 0 2% 0 2%;
+    border: 1px solid rgba(0,0,0,0);
+    background-color: rgba(0, 0, 0, 0);
+    font: inherit;
+    cursor: pointer;
+    display:inline-flex;
+    height:100%;
+    align-items: center;
+}
+#openForm:hover{
+    background-color: rgb(202, 230, 255);
+    border: 1px rgba(0, 0, 0, 0.677) solid;
+    cursor: pointer;
+}
+
+#formView{
+    border: 1px solid rgba(0,0,0,0);
+    grid-area: formView;
+    width: 90%;
+    padding: 10px;
+    border: 10px;
+}
+
+
+
+
+
+
+
+#mediaList{
+    grid-area: mediaList;
+    width:100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-areas: "movieColumn seriesColumn bookColumn";
+    padding: 0 5% 0 5%;
+    box-sizing: border-box;
+}
+li{
+    padding: 7px ;
+    display: block;
+    width:fit-content;
+    justify-self:center;
+}
+li:hover{
+    font-style: oblique;
+    color: aqua;
+    cursor: pointer;
+}
+#seriesColumn{
+    grid-area:seriesColumn;
+    border: 2px gray solid;
+    width: 80%;
+}
+#bookColumn{
+    grid-area:bookColumn;
+    border: 2px gray solid;
+    width: 80%;
+    
+}
+#movieColumn{
+    border: 2px gray solid;
+    width: 80%;
+    grid-area:movieColumn;
+}
